@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apex Kart Run</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2311160f'/%3E%3Cpath d='M8 22 L16 8 L24 22 Z' fill='%23ff9a3c'/%3E%3Ccircle cx='16' cy='19' r='3' fill='%23ffc94a'/%3E%3C/svg%3E">
+<style>
+  :root { color-scheme: dark; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #0d120e;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  #game {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    touch-action: none;
+    outline: none;
+  }
+  /* The status paragraph is for screen readers: present and live, but out of the way visually. */
+  #status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Apex Kart Run, a top-down kart racer" role="img"></canvas>
+<p id="status" role="status" aria-live="polite">Apex Kart Run. Press Enter to race.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
